@@ -11,6 +11,8 @@ import {MatButtonModule} from '@angular/material/button';
 import { PostDashboardComponent } from './shared/components/post-dashboard/post-dashboard.component';
 import { MobileCardComponent } from './shared/components/mobile-card/mobile-card.component';
 import { MobileDashboardComponent } from './shared/components/mobile-dashboard/mobile-dashboard.component';
+import { MovieCardComponent } from './shared/components/movie-card/movie-card.component';
+import { MovieDashboardComponent } from './shared/components/movie-dashboard/movie-dashboard.component';
 
 
 @NgModule({
@@ -21,6 +23,8 @@ import { MobileDashboardComponent } from './shared/components/mobile-dashboard/m
     PostDashboardComponent,
     MobileCardComponent,
     MobileDashboardComponent,
+    MovieCardComponent,
+    MovieDashboardComponent,
     
     
   ],

@@ -1,0 +1,14 @@
+
+<div class="container">
+    <div class="row" *ngIf="moviesArr.length > 0; else noMovies">
+        <div *ngFor="let movie of moviesArr"
+        class="col-md-4 mb-4">
+            <app-movie-card [movieObj]="movie"></app-movie-card>
+        </div>       
+    </div>
+    <ng-template #noMovies>
+       <p class="alert alert-info">
+         No add movie Data!!!!
+       </p>
+    </ng-template>
+</div>
