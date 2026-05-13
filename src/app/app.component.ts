@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import { Ipost } from './shared/models/post';
+import { Iperson } from './shared/models/person';
 
 @Component({
   selector: 'app-root',
@@ -6,5 +8,19 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'IO';
+  title = 'I Love Angular';
+ 
+ 
+  person :Iperson = {
+    fname : 'Rajesh',
+    lname : 'Kasvkar',
+    age : 30
+  }
+
+   postObj :Ipost = {
+  userId: 1,
+  id: 101,
+  title: 'Angular Card Title',
+  body: 'This is the body content of the card. It describes the post details.'
+};
 }
